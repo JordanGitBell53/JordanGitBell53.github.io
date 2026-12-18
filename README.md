@@ -1,7 +1,7 @@
-Title: The Importance of patterns in the fugitivity of the North American enslaved during the 18th and 19th centuries. 
+Title: The Importance of patterns in the branding and scarring of the North American enslaved during the 18th and 19th centuries. 
  
 
-Using Freedom on the Move, this project aims to visualize and assess data within North American enslaved fugitivity (escapism), and use those findings to analyze patterns in fugitivity, and associate/align them with historical patterns in slavery.
+Using Freedom on the Move, I am seeking to answer questions regarding the branding/scarring of the North American enslaved during this time. Specifically, though, I wish to understand what patterns or significances we can see or visualize through this data, and if the practice of branding throughout this time has changed significantly, or is highly influenced by certain factors.
 
 ## Files
 
